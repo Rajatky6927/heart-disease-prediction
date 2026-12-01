@@ -1,0 +1,150 @@
+{
+  "training_date": "2026-05-22T23:24:46.605877",
+  "target_mode": "multiclass",
+  "target_description": "0=no disease, 1-4=increasing heart disease severity",
+  "total_models_defined": 22,
+  "total_models_trained": 22,
+  "models_trained": [
+    "dummy_baseline",
+    "logistic_regression",
+    "ridge_classifier",
+    "sgd_classifier",
+    "perceptron",
+    "knn",
+    "gaussian_nb",
+    "linear_svm",
+    "svm_rbf",
+    "decision_tree",
+    "random_forest",
+    "extra_trees",
+    "bagging",
+    "adaboost",
+    "gradient_boosting",
+    "hist_gradient_boosting",
+    "linear_discriminant_analysis",
+    "nearest_centroid",
+    "xgboost",
+    "lightgbm",
+    "catboost",
+    "random_forest_random_search"
+  ],
+  "training_log": [
+    {
+      "model": "dummy_baseline",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.589301"
+    },
+    {
+      "model": "logistic_regression",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.609575"
+    },
+    {
+      "model": "ridge_classifier",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.613454"
+    },
+    {
+      "model": "sgd_classifier",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.645067"
+    },
+    {
+      "model": "perceptron",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.651236"
+    },
+    {
+      "model": "knn",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.653459"
+    },
+    {
+      "model": "gaussian_nb",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.656121"
+    },
+    {
+      "model": "linear_svm",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.663501"
+    },
+    {
+      "model": "svm_rbf",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.778239"
+    },
+    {
+      "model": "decision_tree",
+      "status": "success",
+      "timestamp": "2026-05-22T23:23:59.784518"
+    },
+    {
+      "model": "random_forest",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:00.677017"
+    },
+    {
+      "model": "extra_trees",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:01.307531"
+    },
+    {
+      "model": "bagging",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:04.333946"
+    },
+    {
+      "model": "adaboost",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:04.546451"
+    },
+    {
+      "model": "gradient_boosting",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:05.338643"
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:32.119297"
+    },
+    {
+      "model": "linear_discriminant_analysis",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:32.126542"
+    },
+    {
+      "model": "nearest_centroid",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:32.130217"
+    },
+    {
+      "model": "xgboost",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:35.398416"
+    },
+    {
+      "model": "lightgbm",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:43.221316"
+    },
+    {
+      "model": "catboost",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:43.876781"
+    },
+    {
+      "model": "random_forest_random_search",
+      "status": "success",
+      "timestamp": "2026-05-22T23:24:46.605213"
+    }
+  ],
+  "data_split": {
+    "train_samples": 736,
+    "test_samples": 184,
+    "features": 29,
+    "random_state": 42,
+    "split_before_preprocessing": true
+  }
+}
